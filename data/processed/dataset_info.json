@@ -1,0 +1,19 @@
+{
+  "num_drugs": 68,
+  "num_proteins": 442,
+  "num_interactions": 30056,
+  "drug_node_feat_dim": 15,
+  "protein_vocab_size": 21,
+  "protein_max_seq_len": 2549,
+  "affinity_unit": "nM",
+  "affinity_range": {
+    "min": 0.016,
+    "max": 10000.0,
+    "mean": 7415.876611724781
+  },
+  "files": {
+    "drug_graphs": "drug_graphs.pt",
+    "protein_sequences": "protein_sequences.pt",
+    "interactions": "interactions.csv"
+  }
+}

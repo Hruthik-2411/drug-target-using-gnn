@@ -1,0 +1,31 @@
+{
+  "num_triples": 2633,
+  "num_entities": 518,
+  "num_relations": 3,
+  "relation_distribution": {
+    "similar_to": 1348,
+    "homologous_to": 1056,
+    "has_functional_group": 229
+  },
+  "entity_types": {
+    "drugs": 68,
+    "proteins": 442,
+    "features": 8
+  },
+  "degree_statistics": {
+    "average": 14.546961325966851,
+    "max": 84,
+    "min": 2
+  },
+  "isolated_nodes": {
+    "drugs": 0,
+    "proteins": 156
+  },
+  "data_leakage_check": "PASSED",
+  "configuration": {
+    "drug_similarity_threshold": 0.15,
+    "protein_similarity_threshold": 0.2,
+    "k_mer_size": 3,
+    "similarity_method": "k-mer Jaccard"
+  }
+}

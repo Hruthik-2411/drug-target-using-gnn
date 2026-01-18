@@ -1,0 +1,3078 @@
+{
+  "entity2kg_id": {
+    "drug_0": 0,
+    "drug_1": 1,
+    "drug_10": 2,
+    "drug_11": 3,
+    "drug_12": 4,
+    "drug_13": 5,
+    "drug_14": 6,
+    "drug_15": 7,
+    "drug_16": 8,
+    "drug_17": 9,
+    "drug_18": 10,
+    "drug_19": 11,
+    "drug_2": 12,
+    "drug_20": 13,
+    "drug_21": 14,
+    "drug_22": 15,
+    "drug_23": 16,
+    "drug_24": 17,
+    "drug_25": 18,
+    "drug_26": 19,
+    "drug_27": 20,
+    "drug_28": 21,
+    "drug_29": 22,
+    "drug_3": 23,
+    "drug_30": 24,
+    "drug_31": 25,
+    "drug_32": 26,
+    "drug_33": 27,
+    "drug_34": 28,
+    "drug_35": 29,
+    "drug_36": 30,
+    "drug_37": 31,
+    "drug_38": 32,
+    "drug_39": 33,
+    "drug_4": 34,
+    "drug_40": 35,
+    "drug_41": 36,
+    "drug_42": 37,
+    "drug_43": 38,
+    "drug_44": 39,
+    "drug_45": 40,
+    "drug_46": 41,
+    "drug_47": 42,
+    "drug_48": 43,
+    "drug_49": 44,
+    "drug_5": 45,
+    "drug_50": 46,
+    "drug_51": 47,
+    "drug_52": 48,
+    "drug_53": 49,
+    "drug_54": 50,
+    "drug_55": 51,
+    "drug_56": 52,
+    "drug_57": 53,
+    "drug_58": 54,
+    "drug_59": 55,
+    "drug_6": 56,
+    "drug_60": 57,
+    "drug_61": 58,
+    "drug_62": 59,
+    "drug_63": 60,
+    "drug_64": 61,
+    "drug_65": 62,
+    "drug_66": 63,
+    "drug_67": 64,
+    "drug_7": 65,
+    "drug_8": 66,
+    "drug_9": 67,
+    "feature_amide": 68,
+    "feature_amine": 69,
+    "feature_carboxyl": 70,
+    "feature_ether": 71,
+    "feature_hydroxyl": 72,
+    "feature_ketone": 73,
+    "feature_phenyl": 74,
+    "feature_sulfone": 75,
+    "protein_0": 76,
+    "protein_1": 77,
+    "protein_10": 78,
+    "protein_100": 79,
+    "protein_101": 80,
+    "protein_102": 81,
+    "protein_103": 82,
+    "protein_104": 83,
+    "protein_105": 84,
+    "protein_106": 85,
+    "protein_107": 86,
+    "protein_108": 87,
+    "protein_109": 88,
+    "protein_11": 89,
+    "protein_110": 90,
+    "protein_111": 91,
+    "protein_112": 92,
+    "protein_113": 93,
+    "protein_114": 94,
+    "protein_115": 95,
+    "protein_116": 96,
+    "protein_117": 97,
+    "protein_118": 98,
+    "protein_119": 99,
+    "protein_12": 100,
+    "protein_120": 101,
+    "protein_121": 102,
+    "protein_122": 103,
+    "protein_123": 104,
+    "protein_124": 105,
+    "protein_125": 106,
+    "protein_126": 107,
+    "protein_127": 108,
+    "protein_128": 109,
+    "protein_129": 110,
+    "protein_13": 111,
+    "protein_130": 112,
+    "protein_131": 113,
+    "protein_132": 114,
+    "protein_133": 115,
+    "protein_134": 116,
+    "protein_135": 117,
+    "protein_136": 118,
+    "protein_137": 119,
+    "protein_138": 120,
+    "protein_139": 121,
+    "protein_14": 122,
+    "protein_140": 123,
+    "protein_141": 124,
+    "protein_142": 125,
+    "protein_143": 126,
+    "protein_144": 127,
+    "protein_145": 128,
+    "protein_146": 129,
+    "protein_147": 130,
+    "protein_148": 131,
+    "protein_149": 132,
+    "protein_15": 133,
+    "protein_150": 134,
+    "protein_151": 135,
+    "protein_152": 136,
+    "protein_153": 137,
+    "protein_154": 138,
+    "protein_155": 139,
+    "protein_156": 140,
+    "protein_157": 141,
+    "protein_158": 142,
+    "protein_159": 143,
+    "protein_16": 144,
+    "protein_160": 145,
+    "protein_161": 146,
+    "protein_162": 147,
+    "protein_163": 148,
+    "protein_164": 149,
+    "protein_165": 150,
+    "protein_166": 151,
+    "protein_167": 152,
+    "protein_168": 153,
+    "protein_169": 154,
+    "protein_17": 155,
+    "protein_170": 156,
+    "protein_171": 157,
+    "protein_172": 158,
+    "protein_173": 159,
+    "protein_174": 160,
+    "protein_175": 161,
+    "protein_176": 162,
+    "protein_177": 163,
+    "protein_178": 164,
+    "protein_179": 165,
+    "protein_18": 166,
+    "protein_180": 167,
+    "protein_181": 168,
+    "protein_182": 169,
+    "protein_183": 170,
+    "protein_184": 171,
+    "protein_185": 172,
+    "protein_186": 173,
+    "protein_187": 174,
+    "protein_188": 175,
+    "protein_189": 176,
+    "protein_19": 177,
+    "protein_190": 178,
+    "protein_191": 179,
+    "protein_192": 180,
+    "protein_193": 181,
+    "protein_194": 182,
+    "protein_195": 183,
+    "protein_196": 184,
+    "protein_197": 185,
+    "protein_198": 186,
+    "protein_199": 187,
+    "protein_2": 188,
+    "protein_20": 189,
+    "protein_200": 190,
+    "protein_201": 191,
+    "protein_202": 192,
+    "protein_203": 193,
+    "protein_204": 194,
+    "protein_205": 195,
+    "protein_206": 196,
+    "protein_207": 197,
+    "protein_208": 198,
+    "protein_209": 199,
+    "protein_21": 200,
+    "protein_210": 201,
+    "protein_211": 202,
+    "protein_212": 203,
+    "protein_213": 204,
+    "protein_214": 205,
+    "protein_215": 206,
+    "protein_216": 207,
+    "protein_217": 208,
+    "protein_218": 209,
+    "protein_219": 210,
+    "protein_22": 211,
+    "protein_220": 212,
+    "protein_221": 213,
+    "protein_222": 214,
+    "protein_223": 215,
+    "protein_224": 216,
+    "protein_225": 217,
+    "protein_226": 218,
+    "protein_227": 219,
+    "protein_228": 220,
+    "protein_229": 221,
+    "protein_23": 222,
+    "protein_230": 223,
+    "protein_231": 224,
+    "protein_232": 225,
+    "protein_233": 226,
+    "protein_234": 227,
+    "protein_235": 228,
+    "protein_236": 229,
+    "protein_237": 230,
+    "protein_238": 231,
+    "protein_239": 232,
+    "protein_24": 233,
+    "protein_240": 234,
+    "protein_241": 235,
+    "protein_242": 236,
+    "protein_243": 237,
+    "protein_244": 238,
+    "protein_245": 239,
+    "protein_246": 240,
+    "protein_247": 241,
+    "protein_248": 242,
+    "protein_249": 243,
+    "protein_25": 244,
+    "protein_250": 245,
+    "protein_251": 246,
+    "protein_252": 247,
+    "protein_253": 248,
+    "protein_254": 249,
+    "protein_255": 250,
+    "protein_256": 251,
+    "protein_257": 252,
+    "protein_258": 253,
+    "protein_259": 254,
+    "protein_26": 255,
+    "protein_260": 256,
+    "protein_261": 257,
+    "protein_262": 258,
+    "protein_263": 259,
+    "protein_264": 260,
+    "protein_265": 261,
+    "protein_266": 262,
+    "protein_267": 263,
+    "protein_268": 264,
+    "protein_269": 265,
+    "protein_27": 266,
+    "protein_270": 267,
+    "protein_271": 268,
+    "protein_272": 269,
+    "protein_273": 270,
+    "protein_274": 271,
+    "protein_275": 272,
+    "protein_276": 273,
+    "protein_277": 274,
+    "protein_278": 275,
+    "protein_279": 276,
+    "protein_28": 277,
+    "protein_280": 278,
+    "protein_281": 279,
+    "protein_282": 280,
+    "protein_283": 281,
+    "protein_284": 282,
+    "protein_285": 283,
+    "protein_286": 284,
+    "protein_287": 285,
+    "protein_288": 286,
+    "protein_289": 287,
+    "protein_29": 288,
+    "protein_290": 289,
+    "protein_291": 290,
+    "protein_292": 291,
+    "protein_293": 292,
+    "protein_294": 293,
+    "protein_295": 294,
+    "protein_296": 295,
+    "protein_297": 296,
+    "protein_298": 297,
+    "protein_299": 298,
+    "protein_3": 299,
+    "protein_30": 300,
+    "protein_300": 301,
+    "protein_301": 302,
+    "protein_302": 303,
+    "protein_303": 304,
+    "protein_304": 305,
+    "protein_305": 306,
+    "protein_306": 307,
+    "protein_307": 308,
+    "protein_308": 309,
+    "protein_309": 310,
+    "protein_31": 311,
+    "protein_310": 312,
+    "protein_311": 313,
+    "protein_312": 314,
+    "protein_313": 315,
+    "protein_314": 316,
+    "protein_315": 317,
+    "protein_316": 318,
+    "protein_317": 319,
+    "protein_318": 320,
+    "protein_319": 321,
+    "protein_32": 322,
+    "protein_320": 323,
+    "protein_321": 324,
+    "protein_322": 325,
+    "protein_323": 326,
+    "protein_324": 327,
+    "protein_325": 328,
+    "protein_326": 329,
+    "protein_327": 330,
+    "protein_328": 331,
+    "protein_329": 332,
+    "protein_33": 333,
+    "protein_330": 334,
+    "protein_331": 335,
+    "protein_332": 336,
+    "protein_333": 337,
+    "protein_334": 338,
+    "protein_335": 339,
+    "protein_336": 340,
+    "protein_337": 341,
+    "protein_338": 342,
+    "protein_339": 343,
+    "protein_34": 344,
+    "protein_340": 345,
+    "protein_341": 346,
+    "protein_342": 347,
+    "protein_343": 348,
+    "protein_344": 349,
+    "protein_345": 350,
+    "protein_346": 351,
+    "protein_347": 352,
+    "protein_348": 353,
+    "protein_349": 354,
+    "protein_35": 355,
+    "protein_350": 356,
+    "protein_351": 357,
+    "protein_352": 358,
+    "protein_353": 359,
+    "protein_354": 360,
+    "protein_355": 361,
+    "protein_356": 362,
+    "protein_357": 363,
+    "protein_358": 364,
+    "protein_359": 365,
+    "protein_36": 366,
+    "protein_360": 367,
+    "protein_361": 368,
+    "protein_362": 369,
+    "protein_363": 370,
+    "protein_364": 371,
+    "protein_365": 372,
+    "protein_366": 373,
+    "protein_367": 374,
+    "protein_368": 375,
+    "protein_369": 376,
+    "protein_37": 377,
+    "protein_370": 378,
+    "protein_371": 379,
+    "protein_372": 380,
+    "protein_373": 381,
+    "protein_374": 382,
+    "protein_375": 383,
+    "protein_376": 384,
+    "protein_377": 385,
+    "protein_378": 386,
+    "protein_379": 387,
+    "protein_38": 388,
+    "protein_380": 389,
+    "protein_381": 390,
+    "protein_382": 391,
+    "protein_383": 392,
+    "protein_384": 393,
+    "protein_385": 394,
+    "protein_386": 395,
+    "protein_387": 396,
+    "protein_388": 397,
+    "protein_389": 398,
+    "protein_39": 399,
+    "protein_390": 400,
+    "protein_391": 401,
+    "protein_392": 402,
+    "protein_393": 403,
+    "protein_394": 404,
+    "protein_395": 405,
+    "protein_396": 406,
+    "protein_397": 407,
+    "protein_398": 408,
+    "protein_399": 409,
+    "protein_4": 410,
+    "protein_40": 411,
+    "protein_400": 412,
+    "protein_401": 413,
+    "protein_402": 414,
+    "protein_403": 415,
+    "protein_404": 416,
+    "protein_405": 417,
+    "protein_406": 418,
+    "protein_407": 419,
+    "protein_408": 420,
+    "protein_409": 421,
+    "protein_41": 422,
+    "protein_410": 423,
+    "protein_411": 424,
+    "protein_412": 425,
+    "protein_413": 426,
+    "protein_414": 427,
+    "protein_415": 428,
+    "protein_416": 429,
+    "protein_417": 430,
+    "protein_418": 431,
+    "protein_419": 432,
+    "protein_42": 433,
+    "protein_420": 434,
+    "protein_421": 435,
+    "protein_422": 436,
+    "protein_423": 437,
+    "protein_424": 438,
+    "protein_425": 439,
+    "protein_426": 440,
+    "protein_427": 441,
+    "protein_428": 442,
+    "protein_429": 443,
+    "protein_43": 444,
+    "protein_430": 445,
+    "protein_431": 446,
+    "protein_432": 447,
+    "protein_433": 448,
+    "protein_434": 449,
+    "protein_435": 450,
+    "protein_436": 451,
+    "protein_437": 452,
+    "protein_438": 453,
+    "protein_439": 454,
+    "protein_44": 455,
+    "protein_440": 456,
+    "protein_441": 457,
+    "protein_45": 458,
+    "protein_46": 459,
+    "protein_47": 460,
+    "protein_48": 461,
+    "protein_49": 462,
+    "protein_5": 463,
+    "protein_50": 464,
+    "protein_51": 465,
+    "protein_52": 466,
+    "protein_53": 467,
+    "protein_54": 468,
+    "protein_55": 469,
+    "protein_56": 470,
+    "protein_57": 471,
+    "protein_58": 472,
+    "protein_59": 473,
+    "protein_6": 474,
+    "protein_60": 475,
+    "protein_61": 476,
+    "protein_62": 477,
+    "protein_63": 478,
+    "protein_64": 479,
+    "protein_65": 480,
+    "protein_66": 481,
+    "protein_67": 482,
+    "protein_68": 483,
+    "protein_69": 484,
+    "protein_7": 485,
+    "protein_70": 486,
+    "protein_71": 487,
+    "protein_72": 488,
+    "protein_73": 489,
+    "protein_74": 490,
+    "protein_75": 491,
+    "protein_76": 492,
+    "protein_77": 493,
+    "protein_78": 494,
+    "protein_79": 495,
+    "protein_8": 496,
+    "protein_80": 497,
+    "protein_81": 498,
+    "protein_82": 499,
+    "protein_83": 500,
+    "protein_84": 501,
+    "protein_85": 502,
+    "protein_86": 503,
+    "protein_87": 504,
+    "protein_88": 505,
+    "protein_89": 506,
+    "protein_9": 507,
+    "protein_90": 508,
+    "protein_91": 509,
+    "protein_92": 510,
+    "protein_93": 511,
+    "protein_94": 512,
+    "protein_95": 513,
+    "protein_96": 514,
+    "protein_97": 515,
+    "protein_98": 516,
+    "protein_99": 517
+  },
+  "davis_to_kg": {
+    "drug_0": 0,
+    "drug_1": 1,
+    "drug_10": 2,
+    "drug_11": 3,
+    "drug_12": 4,
+    "drug_13": 5,
+    "drug_14": 6,
+    "drug_15": 7,
+    "drug_16": 8,
+    "drug_17": 9,
+    "drug_18": 10,
+    "drug_19": 11,
+    "drug_2": 12,
+    "drug_20": 13,
+    "drug_21": 14,
+    "drug_22": 15,
+    "drug_23": 16,
+    "drug_24": 17,
+    "drug_25": 18,
+    "drug_26": 19,
+    "drug_27": 20,
+    "drug_28": 21,
+    "drug_29": 22,
+    "drug_3": 23,
+    "drug_30": 24,
+    "drug_31": 25,
+    "drug_32": 26,
+    "drug_33": 27,
+    "drug_34": 28,
+    "drug_35": 29,
+    "drug_36": 30,
+    "drug_37": 31,
+    "drug_38": 32,
+    "drug_39": 33,
+    "drug_4": 34,
+    "drug_40": 35,
+    "drug_41": 36,
+    "drug_42": 37,
+    "drug_43": 38,
+    "drug_44": 39,
+    "drug_45": 40,
+    "drug_46": 41,
+    "drug_47": 42,
+    "drug_48": 43,
+    "drug_49": 44,
+    "drug_5": 45,
+    "drug_50": 46,
+    "drug_51": 47,
+    "drug_52": 48,
+    "drug_53": 49,
+    "drug_54": 50,
+    "drug_55": 51,
+    "drug_56": 52,
+    "drug_57": 53,
+    "drug_58": 54,
+    "drug_59": 55,
+    "drug_6": 56,
+    "drug_60": 57,
+    "drug_61": 58,
+    "drug_62": 59,
+    "drug_63": 60,
+    "drug_64": 61,
+    "drug_65": 62,
+    "drug_66": 63,
+    "drug_67": 64,
+    "drug_7": 65,
+    "drug_8": 66,
+    "drug_9": 67,
+    "protein_0": 76,
+    "protein_1": 77,
+    "protein_10": 78,
+    "protein_100": 79,
+    "protein_101": 80,
+    "protein_102": 81,
+    "protein_103": 82,
+    "protein_104": 83,
+    "protein_105": 84,
+    "protein_106": 85,
+    "protein_107": 86,
+    "protein_108": 87,
+    "protein_109": 88,
+    "protein_11": 89,
+    "protein_110": 90,
+    "protein_111": 91,
+    "protein_112": 92,
+    "protein_113": 93,
+    "protein_114": 94,
+    "protein_115": 95,
+    "protein_116": 96,
+    "protein_117": 97,
+    "protein_118": 98,
+    "protein_119": 99,
+    "protein_12": 100,
+    "protein_120": 101,
+    "protein_121": 102,
+    "protein_122": 103,
+    "protein_123": 104,
+    "protein_124": 105,
+    "protein_125": 106,
+    "protein_126": 107,
+    "protein_127": 108,
+    "protein_128": 109,
+    "protein_129": 110,
+    "protein_13": 111,
+    "protein_130": 112,
+    "protein_131": 113,
+    "protein_132": 114,
+    "protein_133": 115,
+    "protein_134": 116,
+    "protein_135": 117,
+    "protein_136": 118,
+    "protein_137": 119,
+    "protein_138": 120,
+    "protein_139": 121,
+    "protein_14": 122,
+    "protein_140": 123,
+    "protein_141": 124,
+    "protein_142": 125,
+    "protein_143": 126,
+    "protein_144": 127,
+    "protein_145": 128,
+    "protein_146": 129,
+    "protein_147": 130,
+    "protein_148": 131,
+    "protein_149": 132,
+    "protein_15": 133,
+    "protein_150": 134,
+    "protein_151": 135,
+    "protein_152": 136,
+    "protein_153": 137,
+    "protein_154": 138,
+    "protein_155": 139,
+    "protein_156": 140,
+    "protein_157": 141,
+    "protein_158": 142,
+    "protein_159": 143,
+    "protein_16": 144,
+    "protein_160": 145,
+    "protein_161": 146,
+    "protein_162": 147,
+    "protein_163": 148,
+    "protein_164": 149,
+    "protein_165": 150,
+    "protein_166": 151,
+    "protein_167": 152,
+    "protein_168": 153,
+    "protein_169": 154,
+    "protein_17": 155,
+    "protein_170": 156,
+    "protein_171": 157,
+    "protein_172": 158,
+    "protein_173": 159,
+    "protein_174": 160,
+    "protein_175": 161,
+    "protein_176": 162,
+    "protein_177": 163,
+    "protein_178": 164,
+    "protein_179": 165,
+    "protein_18": 166,
+    "protein_180": 167,
+    "protein_181": 168,
+    "protein_182": 169,
+    "protein_183": 170,
+    "protein_184": 171,
+    "protein_185": 172,
+    "protein_186": 173,
+    "protein_187": 174,
+    "protein_188": 175,
+    "protein_189": 176,
+    "protein_19": 177,
+    "protein_190": 178,
+    "protein_191": 179,
+    "protein_192": 180,
+    "protein_193": 181,
+    "protein_194": 182,
+    "protein_195": 183,
+    "protein_196": 184,
+    "protein_197": 185,
+    "protein_198": 186,
+    "protein_199": 187,
+    "protein_2": 188,
+    "protein_20": 189,
+    "protein_200": 190,
+    "protein_201": 191,
+    "protein_202": 192,
+    "protein_203": 193,
+    "protein_204": 194,
+    "protein_205": 195,
+    "protein_206": 196,
+    "protein_207": 197,
+    "protein_208": 198,
+    "protein_209": 199,
+    "protein_21": 200,
+    "protein_210": 201,
+    "protein_211": 202,
+    "protein_212": 203,
+    "protein_213": 204,
+    "protein_214": 205,
+    "protein_215": 206,
+    "protein_216": 207,
+    "protein_217": 208,
+    "protein_218": 209,
+    "protein_219": 210,
+    "protein_22": 211,
+    "protein_220": 212,
+    "protein_221": 213,
+    "protein_222": 214,
+    "protein_223": 215,
+    "protein_224": 216,
+    "protein_225": 217,
+    "protein_226": 218,
+    "protein_227": 219,
+    "protein_228": 220,
+    "protein_229": 221,
+    "protein_23": 222,
+    "protein_230": 223,
+    "protein_231": 224,
+    "protein_232": 225,
+    "protein_233": 226,
+    "protein_234": 227,
+    "protein_235": 228,
+    "protein_236": 229,
+    "protein_237": 230,
+    "protein_238": 231,
+    "protein_239": 232,
+    "protein_24": 233,
+    "protein_240": 234,
+    "protein_241": 235,
+    "protein_242": 236,
+    "protein_243": 237,
+    "protein_244": 238,
+    "protein_245": 239,
+    "protein_246": 240,
+    "protein_247": 241,
+    "protein_248": 242,
+    "protein_249": 243,
+    "protein_25": 244,
+    "protein_250": 245,
+    "protein_251": 246,
+    "protein_252": 247,
+    "protein_253": 248,
+    "protein_254": 249,
+    "protein_255": 250,
+    "protein_256": 251,
+    "protein_257": 252,
+    "protein_258": 253,
+    "protein_259": 254,
+    "protein_26": 255,
+    "protein_260": 256,
+    "protein_261": 257,
+    "protein_262": 258,
+    "protein_263": 259,
+    "protein_264": 260,
+    "protein_265": 261,
+    "protein_266": 262,
+    "protein_267": 263,
+    "protein_268": 264,
+    "protein_269": 265,
+    "protein_27": 266,
+    "protein_270": 267,
+    "protein_271": 268,
+    "protein_272": 269,
+    "protein_273": 270,
+    "protein_274": 271,
+    "protein_275": 272,
+    "protein_276": 273,
+    "protein_277": 274,
+    "protein_278": 275,
+    "protein_279": 276,
+    "protein_28": 277,
+    "protein_280": 278,
+    "protein_281": 279,
+    "protein_282": 280,
+    "protein_283": 281,
+    "protein_284": 282,
+    "protein_285": 283,
+    "protein_286": 284,
+    "protein_287": 285,
+    "protein_288": 286,
+    "protein_289": 287,
+    "protein_29": 288,
+    "protein_290": 289,
+    "protein_291": 290,
+    "protein_292": 291,
+    "protein_293": 292,
+    "protein_294": 293,
+    "protein_295": 294,
+    "protein_296": 295,
+    "protein_297": 296,
+    "protein_298": 297,
+    "protein_299": 298,
+    "protein_3": 299,
+    "protein_30": 300,
+    "protein_300": 301,
+    "protein_301": 302,
+    "protein_302": 303,
+    "protein_303": 304,
+    "protein_304": 305,
+    "protein_305": 306,
+    "protein_306": 307,
+    "protein_307": 308,
+    "protein_308": 309,
+    "protein_309": 310,
+    "protein_31": 311,
+    "protein_310": 312,
+    "protein_311": 313,
+    "protein_312": 314,
+    "protein_313": 315,
+    "protein_314": 316,
+    "protein_315": 317,
+    "protein_316": 318,
+    "protein_317": 319,
+    "protein_318": 320,
+    "protein_319": 321,
+    "protein_32": 322,
+    "protein_320": 323,
+    "protein_321": 324,
+    "protein_322": 325,
+    "protein_323": 326,
+    "protein_324": 327,
+    "protein_325": 328,
+    "protein_326": 329,
+    "protein_327": 330,
+    "protein_328": 331,
+    "protein_329": 332,
+    "protein_33": 333,
+    "protein_330": 334,
+    "protein_331": 335,
+    "protein_332": 336,
+    "protein_333": 337,
+    "protein_334": 338,
+    "protein_335": 339,
+    "protein_336": 340,
+    "protein_337": 341,
+    "protein_338": 342,
+    "protein_339": 343,
+    "protein_34": 344,
+    "protein_340": 345,
+    "protein_341": 346,
+    "protein_342": 347,
+    "protein_343": 348,
+    "protein_344": 349,
+    "protein_345": 350,
+    "protein_346": 351,
+    "protein_347": 352,
+    "protein_348": 353,
+    "protein_349": 354,
+    "protein_35": 355,
+    "protein_350": 356,
+    "protein_351": 357,
+    "protein_352": 358,
+    "protein_353": 359,
+    "protein_354": 360,
+    "protein_355": 361,
+    "protein_356": 362,
+    "protein_357": 363,
+    "protein_358": 364,
+    "protein_359": 365,
+    "protein_36": 366,
+    "protein_360": 367,
+    "protein_361": 368,
+    "protein_362": 369,
+    "protein_363": 370,
+    "protein_364": 371,
+    "protein_365": 372,
+    "protein_366": 373,
+    "protein_367": 374,
+    "protein_368": 375,
+    "protein_369": 376,
+    "protein_37": 377,
+    "protein_370": 378,
+    "protein_371": 379,
+    "protein_372": 380,
+    "protein_373": 381,
+    "protein_374": 382,
+    "protein_375": 383,
+    "protein_376": 384,
+    "protein_377": 385,
+    "protein_378": 386,
+    "protein_379": 387,
+    "protein_38": 388,
+    "protein_380": 389,
+    "protein_381": 390,
+    "protein_382": 391,
+    "protein_383": 392,
+    "protein_384": 393,
+    "protein_385": 394,
+    "protein_386": 395,
+    "protein_387": 396,
+    "protein_388": 397,
+    "protein_389": 398,
+    "protein_39": 399,
+    "protein_390": 400,
+    "protein_391": 401,
+    "protein_392": 402,
+    "protein_393": 403,
+    "protein_394": 404,
+    "protein_395": 405,
+    "protein_396": 406,
+    "protein_397": 407,
+    "protein_398": 408,
+    "protein_399": 409,
+    "protein_4": 410,
+    "protein_40": 411,
+    "protein_400": 412,
+    "protein_401": 413,
+    "protein_402": 414,
+    "protein_403": 415,
+    "protein_404": 416,
+    "protein_405": 417,
+    "protein_406": 418,
+    "protein_407": 419,
+    "protein_408": 420,
+    "protein_409": 421,
+    "protein_41": 422,
+    "protein_410": 423,
+    "protein_411": 424,
+    "protein_412": 425,
+    "protein_413": 426,
+    "protein_414": 427,
+    "protein_415": 428,
+    "protein_416": 429,
+    "protein_417": 430,
+    "protein_418": 431,
+    "protein_419": 432,
+    "protein_42": 433,
+    "protein_420": 434,
+    "protein_421": 435,
+    "protein_422": 436,
+    "protein_423": 437,
+    "protein_424": 438,
+    "protein_425": 439,
+    "protein_426": 440,
+    "protein_427": 441,
+    "protein_428": 442,
+    "protein_429": 443,
+    "protein_43": 444,
+    "protein_430": 445,
+    "protein_431": 446,
+    "protein_432": 447,
+    "protein_433": 448,
+    "protein_434": 449,
+    "protein_435": 450,
+    "protein_436": 451,
+    "protein_437": 452,
+    "protein_438": 453,
+    "protein_439": 454,
+    "protein_44": 455,
+    "protein_440": 456,
+    "protein_441": 457,
+    "protein_45": 458,
+    "protein_46": 459,
+    "protein_47": 460,
+    "protein_48": 461,
+    "protein_49": 462,
+    "protein_5": 463,
+    "protein_50": 464,
+    "protein_51": 465,
+    "protein_52": 466,
+    "protein_53": 467,
+    "protein_54": 468,
+    "protein_55": 469,
+    "protein_56": 470,
+    "protein_57": 471,
+    "protein_58": 472,
+    "protein_59": 473,
+    "protein_6": 474,
+    "protein_60": 475,
+    "protein_61": 476,
+    "protein_62": 477,
+    "protein_63": 478,
+    "protein_64": 479,
+    "protein_65": 480,
+    "protein_66": 481,
+    "protein_67": 482,
+    "protein_68": 483,
+    "protein_69": 484,
+    "protein_7": 485,
+    "protein_70": 486,
+    "protein_71": 487,
+    "protein_72": 488,
+    "protein_73": 489,
+    "protein_74": 490,
+    "protein_75": 491,
+    "protein_76": 492,
+    "protein_77": 493,
+    "protein_78": 494,
+    "protein_79": 495,
+    "protein_8": 496,
+    "protein_80": 497,
+    "protein_81": 498,
+    "protein_82": 499,
+    "protein_83": 500,
+    "protein_84": 501,
+    "protein_85": 502,
+    "protein_86": 503,
+    "protein_87": 504,
+    "protein_88": 505,
+    "protein_89": 506,
+    "protein_9": 507,
+    "protein_90": 508,
+    "protein_91": 509,
+    "protein_92": 510,
+    "protein_93": 511,
+    "protein_94": 512,
+    "protein_95": 513,
+    "protein_96": 514,
+    "protein_97": 515,
+    "protein_98": 516,
+    "protein_99": 517
+  },
+  "kg_to_davis": {
+    "0": {
+      "type": "drug",
+      "davis_id": 0
+    },
+    "1": {
+      "type": "drug",
+      "davis_id": 1
+    },
+    "2": {
+      "type": "drug",
+      "davis_id": 10
+    },
+    "3": {
+      "type": "drug",
+      "davis_id": 11
+    },
+    "4": {
+      "type": "drug",
+      "davis_id": 12
+    },
+    "5": {
+      "type": "drug",
+      "davis_id": 13
+    },
+    "6": {
+      "type": "drug",
+      "davis_id": 14
+    },
+    "7": {
+      "type": "drug",
+      "davis_id": 15
+    },
+    "8": {
+      "type": "drug",
+      "davis_id": 16
+    },
+    "9": {
+      "type": "drug",
+      "davis_id": 17
+    },
+    "10": {
+      "type": "drug",
+      "davis_id": 18
+    },
+    "11": {
+      "type": "drug",
+      "davis_id": 19
+    },
+    "12": {
+      "type": "drug",
+      "davis_id": 2
+    },
+    "13": {
+      "type": "drug",
+      "davis_id": 20
+    },
+    "14": {
+      "type": "drug",
+      "davis_id": 21
+    },
+    "15": {
+      "type": "drug",
+      "davis_id": 22
+    },
+    "16": {
+      "type": "drug",
+      "davis_id": 23
+    },
+    "17": {
+      "type": "drug",
+      "davis_id": 24
+    },
+    "18": {
+      "type": "drug",
+      "davis_id": 25
+    },
+    "19": {
+      "type": "drug",
+      "davis_id": 26
+    },
+    "20": {
+      "type": "drug",
+      "davis_id": 27
+    },
+    "21": {
+      "type": "drug",
+      "davis_id": 28
+    },
+    "22": {
+      "type": "drug",
+      "davis_id": 29
+    },
+    "23": {
+      "type": "drug",
+      "davis_id": 3
+    },
+    "24": {
+      "type": "drug",
+      "davis_id": 30
+    },
+    "25": {
+      "type": "drug",
+      "davis_id": 31
+    },
+    "26": {
+      "type": "drug",
+      "davis_id": 32
+    },
+    "27": {
+      "type": "drug",
+      "davis_id": 33
+    },
+    "28": {
+      "type": "drug",
+      "davis_id": 34
+    },
+    "29": {
+      "type": "drug",
+      "davis_id": 35
+    },
+    "30": {
+      "type": "drug",
+      "davis_id": 36
+    },
+    "31": {
+      "type": "drug",
+      "davis_id": 37
+    },
+    "32": {
+      "type": "drug",
+      "davis_id": 38
+    },
+    "33": {
+      "type": "drug",
+      "davis_id": 39
+    },
+    "34": {
+      "type": "drug",
+      "davis_id": 4
+    },
+    "35": {
+      "type": "drug",
+      "davis_id": 40
+    },
+    "36": {
+      "type": "drug",
+      "davis_id": 41
+    },
+    "37": {
+      "type": "drug",
+      "davis_id": 42
+    },
+    "38": {
+      "type": "drug",
+      "davis_id": 43
+    },
+    "39": {
+      "type": "drug",
+      "davis_id": 44
+    },
+    "40": {
+      "type": "drug",
+      "davis_id": 45
+    },
+    "41": {
+      "type": "drug",
+      "davis_id": 46
+    },
+    "42": {
+      "type": "drug",
+      "davis_id": 47
+    },
+    "43": {
+      "type": "drug",
+      "davis_id": 48
+    },
+    "44": {
+      "type": "drug",
+      "davis_id": 49
+    },
+    "45": {
+      "type": "drug",
+      "davis_id": 5
+    },
+    "46": {
+      "type": "drug",
+      "davis_id": 50
+    },
+    "47": {
+      "type": "drug",
+      "davis_id": 51
+    },
+    "48": {
+      "type": "drug",
+      "davis_id": 52
+    },
+    "49": {
+      "type": "drug",
+      "davis_id": 53
+    },
+    "50": {
+      "type": "drug",
+      "davis_id": 54
+    },
+    "51": {
+      "type": "drug",
+      "davis_id": 55
+    },
+    "52": {
+      "type": "drug",
+      "davis_id": 56
+    },
+    "53": {
+      "type": "drug",
+      "davis_id": 57
+    },
+    "54": {
+      "type": "drug",
+      "davis_id": 58
+    },
+    "55": {
+      "type": "drug",
+      "davis_id": 59
+    },
+    "56": {
+      "type": "drug",
+      "davis_id": 6
+    },
+    "57": {
+      "type": "drug",
+      "davis_id": 60
+    },
+    "58": {
+      "type": "drug",
+      "davis_id": 61
+    },
+    "59": {
+      "type": "drug",
+      "davis_id": 62
+    },
+    "60": {
+      "type": "drug",
+      "davis_id": 63
+    },
+    "61": {
+      "type": "drug",
+      "davis_id": 64
+    },
+    "62": {
+      "type": "drug",
+      "davis_id": 65
+    },
+    "63": {
+      "type": "drug",
+      "davis_id": 66
+    },
+    "64": {
+      "type": "drug",
+      "davis_id": 67
+    },
+    "65": {
+      "type": "drug",
+      "davis_id": 7
+    },
+    "66": {
+      "type": "drug",
+      "davis_id": 8
+    },
+    "67": {
+      "type": "drug",
+      "davis_id": 9
+    },
+    "76": {
+      "type": "protein",
+      "davis_id": 0
+    },
+    "77": {
+      "type": "protein",
+      "davis_id": 1
+    },
+    "78": {
+      "type": "protein",
+      "davis_id": 10
+    },
+    "79": {
+      "type": "protein",
+      "davis_id": 100
+    },
+    "80": {
+      "type": "protein",
+      "davis_id": 101
+    },
+    "81": {
+      "type": "protein",
+      "davis_id": 102
+    },
+    "82": {
+      "type": "protein",
+      "davis_id": 103
+    },
+    "83": {
+      "type": "protein",
+      "davis_id": 104
+    },
+    "84": {
+      "type": "protein",
+      "davis_id": 105
+    },
+    "85": {
+      "type": "protein",
+      "davis_id": 106
+    },
+    "86": {
+      "type": "protein",
+      "davis_id": 107
+    },
+    "87": {
+      "type": "protein",
+      "davis_id": 108
+    },
+    "88": {
+      "type": "protein",
+      "davis_id": 109
+    },
+    "89": {
+      "type": "protein",
+      "davis_id": 11
+    },
+    "90": {
+      "type": "protein",
+      "davis_id": 110
+    },
+    "91": {
+      "type": "protein",
+      "davis_id": 111
+    },
+    "92": {
+      "type": "protein",
+      "davis_id": 112
+    },
+    "93": {
+      "type": "protein",
+      "davis_id": 113
+    },
+    "94": {
+      "type": "protein",
+      "davis_id": 114
+    },
+    "95": {
+      "type": "protein",
+      "davis_id": 115
+    },
+    "96": {
+      "type": "protein",
+      "davis_id": 116
+    },
+    "97": {
+      "type": "protein",
+      "davis_id": 117
+    },
+    "98": {
+      "type": "protein",
+      "davis_id": 118
+    },
+    "99": {
+      "type": "protein",
+      "davis_id": 119
+    },
+    "100": {
+      "type": "protein",
+      "davis_id": 12
+    },
+    "101": {
+      "type": "protein",
+      "davis_id": 120
+    },
+    "102": {
+      "type": "protein",
+      "davis_id": 121
+    },
+    "103": {
+      "type": "protein",
+      "davis_id": 122
+    },
+    "104": {
+      "type": "protein",
+      "davis_id": 123
+    },
+    "105": {
+      "type": "protein",
+      "davis_id": 124
+    },
+    "106": {
+      "type": "protein",
+      "davis_id": 125
+    },
+    "107": {
+      "type": "protein",
+      "davis_id": 126
+    },
+    "108": {
+      "type": "protein",
+      "davis_id": 127
+    },
+    "109": {
+      "type": "protein",
+      "davis_id": 128
+    },
+    "110": {
+      "type": "protein",
+      "davis_id": 129
+    },
+    "111": {
+      "type": "protein",
+      "davis_id": 13
+    },
+    "112": {
+      "type": "protein",
+      "davis_id": 130
+    },
+    "113": {
+      "type": "protein",
+      "davis_id": 131
+    },
+    "114": {
+      "type": "protein",
+      "davis_id": 132
+    },
+    "115": {
+      "type": "protein",
+      "davis_id": 133
+    },
+    "116": {
+      "type": "protein",
+      "davis_id": 134
+    },
+    "117": {
+      "type": "protein",
+      "davis_id": 135
+    },
+    "118": {
+      "type": "protein",
+      "davis_id": 136
+    },
+    "119": {
+      "type": "protein",
+      "davis_id": 137
+    },
+    "120": {
+      "type": "protein",
+      "davis_id": 138
+    },
+    "121": {
+      "type": "protein",
+      "davis_id": 139
+    },
+    "122": {
+      "type": "protein",
+      "davis_id": 14
+    },
+    "123": {
+      "type": "protein",
+      "davis_id": 140
+    },
+    "124": {
+      "type": "protein",
+      "davis_id": 141
+    },
+    "125": {
+      "type": "protein",
+      "davis_id": 142
+    },
+    "126": {
+      "type": "protein",
+      "davis_id": 143
+    },
+    "127": {
+      "type": "protein",
+      "davis_id": 144
+    },
+    "128": {
+      "type": "protein",
+      "davis_id": 145
+    },
+    "129": {
+      "type": "protein",
+      "davis_id": 146
+    },
+    "130": {
+      "type": "protein",
+      "davis_id": 147
+    },
+    "131": {
+      "type": "protein",
+      "davis_id": 148
+    },
+    "132": {
+      "type": "protein",
+      "davis_id": 149
+    },
+    "133": {
+      "type": "protein",
+      "davis_id": 15
+    },
+    "134": {
+      "type": "protein",
+      "davis_id": 150
+    },
+    "135": {
+      "type": "protein",
+      "davis_id": 151
+    },
+    "136": {
+      "type": "protein",
+      "davis_id": 152
+    },
+    "137": {
+      "type": "protein",
+      "davis_id": 153
+    },
+    "138": {
+      "type": "protein",
+      "davis_id": 154
+    },
+    "139": {
+      "type": "protein",
+      "davis_id": 155
+    },
+    "140": {
+      "type": "protein",
+      "davis_id": 156
+    },
+    "141": {
+      "type": "protein",
+      "davis_id": 157
+    },
+    "142": {
+      "type": "protein",
+      "davis_id": 158
+    },
+    "143": {
+      "type": "protein",
+      "davis_id": 159
+    },
+    "144": {
+      "type": "protein",
+      "davis_id": 16
+    },
+    "145": {
+      "type": "protein",
+      "davis_id": 160
+    },
+    "146": {
+      "type": "protein",
+      "davis_id": 161
+    },
+    "147": {
+      "type": "protein",
+      "davis_id": 162
+    },
+    "148": {
+      "type": "protein",
+      "davis_id": 163
+    },
+    "149": {
+      "type": "protein",
+      "davis_id": 164
+    },
+    "150": {
+      "type": "protein",
+      "davis_id": 165
+    },
+    "151": {
+      "type": "protein",
+      "davis_id": 166
+    },
+    "152": {
+      "type": "protein",
+      "davis_id": 167
+    },
+    "153": {
+      "type": "protein",
+      "davis_id": 168
+    },
+    "154": {
+      "type": "protein",
+      "davis_id": 169
+    },
+    "155": {
+      "type": "protein",
+      "davis_id": 17
+    },
+    "156": {
+      "type": "protein",
+      "davis_id": 170
+    },
+    "157": {
+      "type": "protein",
+      "davis_id": 171
+    },
+    "158": {
+      "type": "protein",
+      "davis_id": 172
+    },
+    "159": {
+      "type": "protein",
+      "davis_id": 173
+    },
+    "160": {
+      "type": "protein",
+      "davis_id": 174
+    },
+    "161": {
+      "type": "protein",
+      "davis_id": 175
+    },
+    "162": {
+      "type": "protein",
+      "davis_id": 176
+    },
+    "163": {
+      "type": "protein",
+      "davis_id": 177
+    },
+    "164": {
+      "type": "protein",
+      "davis_id": 178
+    },
+    "165": {
+      "type": "protein",
+      "davis_id": 179
+    },
+    "166": {
+      "type": "protein",
+      "davis_id": 18
+    },
+    "167": {
+      "type": "protein",
+      "davis_id": 180
+    },
+    "168": {
+      "type": "protein",
+      "davis_id": 181
+    },
+    "169": {
+      "type": "protein",
+      "davis_id": 182
+    },
+    "170": {
+      "type": "protein",
+      "davis_id": 183
+    },
+    "171": {
+      "type": "protein",
+      "davis_id": 184
+    },
+    "172": {
+      "type": "protein",
+      "davis_id": 185
+    },
+    "173": {
+      "type": "protein",
+      "davis_id": 186
+    },
+    "174": {
+      "type": "protein",
+      "davis_id": 187
+    },
+    "175": {
+      "type": "protein",
+      "davis_id": 188
+    },
+    "176": {
+      "type": "protein",
+      "davis_id": 189
+    },
+    "177": {
+      "type": "protein",
+      "davis_id": 19
+    },
+    "178": {
+      "type": "protein",
+      "davis_id": 190
+    },
+    "179": {
+      "type": "protein",
+      "davis_id": 191
+    },
+    "180": {
+      "type": "protein",
+      "davis_id": 192
+    },
+    "181": {
+      "type": "protein",
+      "davis_id": 193
+    },
+    "182": {
+      "type": "protein",
+      "davis_id": 194
+    },
+    "183": {
+      "type": "protein",
+      "davis_id": 195
+    },
+    "184": {
+      "type": "protein",
+      "davis_id": 196
+    },
+    "185": {
+      "type": "protein",
+      "davis_id": 197
+    },
+    "186": {
+      "type": "protein",
+      "davis_id": 198
+    },
+    "187": {
+      "type": "protein",
+      "davis_id": 199
+    },
+    "188": {
+      "type": "protein",
+      "davis_id": 2
+    },
+    "189": {
+      "type": "protein",
+      "davis_id": 20
+    },
+    "190": {
+      "type": "protein",
+      "davis_id": 200
+    },
+    "191": {
+      "type": "protein",
+      "davis_id": 201
+    },
+    "192": {
+      "type": "protein",
+      "davis_id": 202
+    },
+    "193": {
+      "type": "protein",
+      "davis_id": 203
+    },
+    "194": {
+      "type": "protein",
+      "davis_id": 204
+    },
+    "195": {
+      "type": "protein",
+      "davis_id": 205
+    },
+    "196": {
+      "type": "protein",
+      "davis_id": 206
+    },
+    "197": {
+      "type": "protein",
+      "davis_id": 207
+    },
+    "198": {
+      "type": "protein",
+      "davis_id": 208
+    },
+    "199": {
+      "type": "protein",
+      "davis_id": 209
+    },
+    "200": {
+      "type": "protein",
+      "davis_id": 21
+    },
+    "201": {
+      "type": "protein",
+      "davis_id": 210
+    },
+    "202": {
+      "type": "protein",
+      "davis_id": 211
+    },
+    "203": {
+      "type": "protein",
+      "davis_id": 212
+    },
+    "204": {
+      "type": "protein",
+      "davis_id": 213
+    },
+    "205": {
+      "type": "protein",
+      "davis_id": 214
+    },
+    "206": {
+      "type": "protein",
+      "davis_id": 215
+    },
+    "207": {
+      "type": "protein",
+      "davis_id": 216
+    },
+    "208": {
+      "type": "protein",
+      "davis_id": 217
+    },
+    "209": {
+      "type": "protein",
+      "davis_id": 218
+    },
+    "210": {
+      "type": "protein",
+      "davis_id": 219
+    },
+    "211": {
+      "type": "protein",
+      "davis_id": 22
+    },
+    "212": {
+      "type": "protein",
+      "davis_id": 220
+    },
+    "213": {
+      "type": "protein",
+      "davis_id": 221
+    },
+    "214": {
+      "type": "protein",
+      "davis_id": 222
+    },
+    "215": {
+      "type": "protein",
+      "davis_id": 223
+    },
+    "216": {
+      "type": "protein",
+      "davis_id": 224
+    },
+    "217": {
+      "type": "protein",
+      "davis_id": 225
+    },
+    "218": {
+      "type": "protein",
+      "davis_id": 226
+    },
+    "219": {
+      "type": "protein",
+      "davis_id": 227
+    },
+    "220": {
+      "type": "protein",
+      "davis_id": 228
+    },
+    "221": {
+      "type": "protein",
+      "davis_id": 229
+    },
+    "222": {
+      "type": "protein",
+      "davis_id": 23
+    },
+    "223": {
+      "type": "protein",
+      "davis_id": 230
+    },
+    "224": {
+      "type": "protein",
+      "davis_id": 231
+    },
+    "225": {
+      "type": "protein",
+      "davis_id": 232
+    },
+    "226": {
+      "type": "protein",
+      "davis_id": 233
+    },
+    "227": {
+      "type": "protein",
+      "davis_id": 234
+    },
+    "228": {
+      "type": "protein",
+      "davis_id": 235
+    },
+    "229": {
+      "type": "protein",
+      "davis_id": 236
+    },
+    "230": {
+      "type": "protein",
+      "davis_id": 237
+    },
+    "231": {
+      "type": "protein",
+      "davis_id": 238
+    },
+    "232": {
+      "type": "protein",
+      "davis_id": 239
+    },
+    "233": {
+      "type": "protein",
+      "davis_id": 24
+    },
+    "234": {
+      "type": "protein",
+      "davis_id": 240
+    },
+    "235": {
+      "type": "protein",
+      "davis_id": 241
+    },
+    "236": {
+      "type": "protein",
+      "davis_id": 242
+    },
+    "237": {
+      "type": "protein",
+      "davis_id": 243
+    },
+    "238": {
+      "type": "protein",
+      "davis_id": 244
+    },
+    "239": {
+      "type": "protein",
+      "davis_id": 245
+    },
+    "240": {
+      "type": "protein",
+      "davis_id": 246
+    },
+    "241": {
+      "type": "protein",
+      "davis_id": 247
+    },
+    "242": {
+      "type": "protein",
+      "davis_id": 248
+    },
+    "243": {
+      "type": "protein",
+      "davis_id": 249
+    },
+    "244": {
+      "type": "protein",
+      "davis_id": 25
+    },
+    "245": {
+      "type": "protein",
+      "davis_id": 250
+    },
+    "246": {
+      "type": "protein",
+      "davis_id": 251
+    },
+    "247": {
+      "type": "protein",
+      "davis_id": 252
+    },
+    "248": {
+      "type": "protein",
+      "davis_id": 253
+    },
+    "249": {
+      "type": "protein",
+      "davis_id": 254
+    },
+    "250": {
+      "type": "protein",
+      "davis_id": 255
+    },
+    "251": {
+      "type": "protein",
+      "davis_id": 256
+    },
+    "252": {
+      "type": "protein",
+      "davis_id": 257
+    },
+    "253": {
+      "type": "protein",
+      "davis_id": 258
+    },
+    "254": {
+      "type": "protein",
+      "davis_id": 259
+    },
+    "255": {
+      "type": "protein",
+      "davis_id": 26
+    },
+    "256": {
+      "type": "protein",
+      "davis_id": 260
+    },
+    "257": {
+      "type": "protein",
+      "davis_id": 261
+    },
+    "258": {
+      "type": "protein",
+      "davis_id": 262
+    },
+    "259": {
+      "type": "protein",
+      "davis_id": 263
+    },
+    "260": {
+      "type": "protein",
+      "davis_id": 264
+    },
+    "261": {
+      "type": "protein",
+      "davis_id": 265
+    },
+    "262": {
+      "type": "protein",
+      "davis_id": 266
+    },
+    "263": {
+      "type": "protein",
+      "davis_id": 267
+    },
+    "264": {
+      "type": "protein",
+      "davis_id": 268
+    },
+    "265": {
+      "type": "protein",
+      "davis_id": 269
+    },
+    "266": {
+      "type": "protein",
+      "davis_id": 27
+    },
+    "267": {
+      "type": "protein",
+      "davis_id": 270
+    },
+    "268": {
+      "type": "protein",
+      "davis_id": 271
+    },
+    "269": {
+      "type": "protein",
+      "davis_id": 272
+    },
+    "270": {
+      "type": "protein",
+      "davis_id": 273
+    },
+    "271": {
+      "type": "protein",
+      "davis_id": 274
+    },
+    "272": {
+      "type": "protein",
+      "davis_id": 275
+    },
+    "273": {
+      "type": "protein",
+      "davis_id": 276
+    },
+    "274": {
+      "type": "protein",
+      "davis_id": 277
+    },
+    "275": {
+      "type": "protein",
+      "davis_id": 278
+    },
+    "276": {
+      "type": "protein",
+      "davis_id": 279
+    },
+    "277": {
+      "type": "protein",
+      "davis_id": 28
+    },
+    "278": {
+      "type": "protein",
+      "davis_id": 280
+    },
+    "279": {
+      "type": "protein",
+      "davis_id": 281
+    },
+    "280": {
+      "type": "protein",
+      "davis_id": 282
+    },
+    "281": {
+      "type": "protein",
+      "davis_id": 283
+    },
+    "282": {
+      "type": "protein",
+      "davis_id": 284
+    },
+    "283": {
+      "type": "protein",
+      "davis_id": 285
+    },
+    "284": {
+      "type": "protein",
+      "davis_id": 286
+    },
+    "285": {
+      "type": "protein",
+      "davis_id": 287
+    },
+    "286": {
+      "type": "protein",
+      "davis_id": 288
+    },
+    "287": {
+      "type": "protein",
+      "davis_id": 289
+    },
+    "288": {
+      "type": "protein",
+      "davis_id": 29
+    },
+    "289": {
+      "type": "protein",
+      "davis_id": 290
+    },
+    "290": {
+      "type": "protein",
+      "davis_id": 291
+    },
+    "291": {
+      "type": "protein",
+      "davis_id": 292
+    },
+    "292": {
+      "type": "protein",
+      "davis_id": 293
+    },
+    "293": {
+      "type": "protein",
+      "davis_id": 294
+    },
+    "294": {
+      "type": "protein",
+      "davis_id": 295
+    },
+    "295": {
+      "type": "protein",
+      "davis_id": 296
+    },
+    "296": {
+      "type": "protein",
+      "davis_id": 297
+    },
+    "297": {
+      "type": "protein",
+      "davis_id": 298
+    },
+    "298": {
+      "type": "protein",
+      "davis_id": 299
+    },
+    "299": {
+      "type": "protein",
+      "davis_id": 3
+    },
+    "300": {
+      "type": "protein",
+      "davis_id": 30
+    },
+    "301": {
+      "type": "protein",
+      "davis_id": 300
+    },
+    "302": {
+      "type": "protein",
+      "davis_id": 301
+    },
+    "303": {
+      "type": "protein",
+      "davis_id": 302
+    },
+    "304": {
+      "type": "protein",
+      "davis_id": 303
+    },
+    "305": {
+      "type": "protein",
+      "davis_id": 304
+    },
+    "306": {
+      "type": "protein",
+      "davis_id": 305
+    },
+    "307": {
+      "type": "protein",
+      "davis_id": 306
+    },
+    "308": {
+      "type": "protein",
+      "davis_id": 307
+    },
+    "309": {
+      "type": "protein",
+      "davis_id": 308
+    },
+    "310": {
+      "type": "protein",
+      "davis_id": 309
+    },
+    "311": {
+      "type": "protein",
+      "davis_id": 31
+    },
+    "312": {
+      "type": "protein",
+      "davis_id": 310
+    },
+    "313": {
+      "type": "protein",
+      "davis_id": 311
+    },
+    "314": {
+      "type": "protein",
+      "davis_id": 312
+    },
+    "315": {
+      "type": "protein",
+      "davis_id": 313
+    },
+    "316": {
+      "type": "protein",
+      "davis_id": 314
+    },
+    "317": {
+      "type": "protein",
+      "davis_id": 315
+    },
+    "318": {
+      "type": "protein",
+      "davis_id": 316
+    },
+    "319": {
+      "type": "protein",
+      "davis_id": 317
+    },
+    "320": {
+      "type": "protein",
+      "davis_id": 318
+    },
+    "321": {
+      "type": "protein",
+      "davis_id": 319
+    },
+    "322": {
+      "type": "protein",
+      "davis_id": 32
+    },
+    "323": {
+      "type": "protein",
+      "davis_id": 320
+    },
+    "324": {
+      "type": "protein",
+      "davis_id": 321
+    },
+    "325": {
+      "type": "protein",
+      "davis_id": 322
+    },
+    "326": {
+      "type": "protein",
+      "davis_id": 323
+    },
+    "327": {
+      "type": "protein",
+      "davis_id": 324
+    },
+    "328": {
+      "type": "protein",
+      "davis_id": 325
+    },
+    "329": {
+      "type": "protein",
+      "davis_id": 326
+    },
+    "330": {
+      "type": "protein",
+      "davis_id": 327
+    },
+    "331": {
+      "type": "protein",
+      "davis_id": 328
+    },
+    "332": {
+      "type": "protein",
+      "davis_id": 329
+    },
+    "333": {
+      "type": "protein",
+      "davis_id": 33
+    },
+    "334": {
+      "type": "protein",
+      "davis_id": 330
+    },
+    "335": {
+      "type": "protein",
+      "davis_id": 331
+    },
+    "336": {
+      "type": "protein",
+      "davis_id": 332
+    },
+    "337": {
+      "type": "protein",
+      "davis_id": 333
+    },
+    "338": {
+      "type": "protein",
+      "davis_id": 334
+    },
+    "339": {
+      "type": "protein",
+      "davis_id": 335
+    },
+    "340": {
+      "type": "protein",
+      "davis_id": 336
+    },
+    "341": {
+      "type": "protein",
+      "davis_id": 337
+    },
+    "342": {
+      "type": "protein",
+      "davis_id": 338
+    },
+    "343": {
+      "type": "protein",
+      "davis_id": 339
+    },
+    "344": {
+      "type": "protein",
+      "davis_id": 34
+    },
+    "345": {
+      "type": "protein",
+      "davis_id": 340
+    },
+    "346": {
+      "type": "protein",
+      "davis_id": 341
+    },
+    "347": {
+      "type": "protein",
+      "davis_id": 342
+    },
+    "348": {
+      "type": "protein",
+      "davis_id": 343
+    },
+    "349": {
+      "type": "protein",
+      "davis_id": 344
+    },
+    "350": {
+      "type": "protein",
+      "davis_id": 345
+    },
+    "351": {
+      "type": "protein",
+      "davis_id": 346
+    },
+    "352": {
+      "type": "protein",
+      "davis_id": 347
+    },
+    "353": {
+      "type": "protein",
+      "davis_id": 348
+    },
+    "354": {
+      "type": "protein",
+      "davis_id": 349
+    },
+    "355": {
+      "type": "protein",
+      "davis_id": 35
+    },
+    "356": {
+      "type": "protein",
+      "davis_id": 350
+    },
+    "357": {
+      "type": "protein",
+      "davis_id": 351
+    },
+    "358": {
+      "type": "protein",
+      "davis_id": 352
+    },
+    "359": {
+      "type": "protein",
+      "davis_id": 353
+    },
+    "360": {
+      "type": "protein",
+      "davis_id": 354
+    },
+    "361": {
+      "type": "protein",
+      "davis_id": 355
+    },
+    "362": {
+      "type": "protein",
+      "davis_id": 356
+    },
+    "363": {
+      "type": "protein",
+      "davis_id": 357
+    },
+    "364": {
+      "type": "protein",
+      "davis_id": 358
+    },
+    "365": {
+      "type": "protein",
+      "davis_id": 359
+    },
+    "366": {
+      "type": "protein",
+      "davis_id": 36
+    },
+    "367": {
+      "type": "protein",
+      "davis_id": 360
+    },
+    "368": {
+      "type": "protein",
+      "davis_id": 361
+    },
+    "369": {
+      "type": "protein",
+      "davis_id": 362
+    },
+    "370": {
+      "type": "protein",
+      "davis_id": 363
+    },
+    "371": {
+      "type": "protein",
+      "davis_id": 364
+    },
+    "372": {
+      "type": "protein",
+      "davis_id": 365
+    },
+    "373": {
+      "type": "protein",
+      "davis_id": 366
+    },
+    "374": {
+      "type": "protein",
+      "davis_id": 367
+    },
+    "375": {
+      "type": "protein",
+      "davis_id": 368
+    },
+    "376": {
+      "type": "protein",
+      "davis_id": 369
+    },
+    "377": {
+      "type": "protein",
+      "davis_id": 37
+    },
+    "378": {
+      "type": "protein",
+      "davis_id": 370
+    },
+    "379": {
+      "type": "protein",
+      "davis_id": 371
+    },
+    "380": {
+      "type": "protein",
+      "davis_id": 372
+    },
+    "381": {
+      "type": "protein",
+      "davis_id": 373
+    },
+    "382": {
+      "type": "protein",
+      "davis_id": 374
+    },
+    "383": {
+      "type": "protein",
+      "davis_id": 375
+    },
+    "384": {
+      "type": "protein",
+      "davis_id": 376
+    },
+    "385": {
+      "type": "protein",
+      "davis_id": 377
+    },
+    "386": {
+      "type": "protein",
+      "davis_id": 378
+    },
+    "387": {
+      "type": "protein",
+      "davis_id": 379
+    },
+    "388": {
+      "type": "protein",
+      "davis_id": 38
+    },
+    "389": {
+      "type": "protein",
+      "davis_id": 380
+    },
+    "390": {
+      "type": "protein",
+      "davis_id": 381
+    },
+    "391": {
+      "type": "protein",
+      "davis_id": 382
+    },
+    "392": {
+      "type": "protein",
+      "davis_id": 383
+    },
+    "393": {
+      "type": "protein",
+      "davis_id": 384
+    },
+    "394": {
+      "type": "protein",
+      "davis_id": 385
+    },
+    "395": {
+      "type": "protein",
+      "davis_id": 386
+    },
+    "396": {
+      "type": "protein",
+      "davis_id": 387
+    },
+    "397": {
+      "type": "protein",
+      "davis_id": 388
+    },
+    "398": {
+      "type": "protein",
+      "davis_id": 389
+    },
+    "399": {
+      "type": "protein",
+      "davis_id": 39
+    },
+    "400": {
+      "type": "protein",
+      "davis_id": 390
+    },
+    "401": {
+      "type": "protein",
+      "davis_id": 391
+    },
+    "402": {
+      "type": "protein",
+      "davis_id": 392
+    },
+    "403": {
+      "type": "protein",
+      "davis_id": 393
+    },
+    "404": {
+      "type": "protein",
+      "davis_id": 394
+    },
+    "405": {
+      "type": "protein",
+      "davis_id": 395
+    },
+    "406": {
+      "type": "protein",
+      "davis_id": 396
+    },
+    "407": {
+      "type": "protein",
+      "davis_id": 397
+    },
+    "408": {
+      "type": "protein",
+      "davis_id": 398
+    },
+    "409": {
+      "type": "protein",
+      "davis_id": 399
+    },
+    "410": {
+      "type": "protein",
+      "davis_id": 4
+    },
+    "411": {
+      "type": "protein",
+      "davis_id": 40
+    },
+    "412": {
+      "type": "protein",
+      "davis_id": 400
+    },
+    "413": {
+      "type": "protein",
+      "davis_id": 401
+    },
+    "414": {
+      "type": "protein",
+      "davis_id": 402
+    },
+    "415": {
+      "type": "protein",
+      "davis_id": 403
+    },
+    "416": {
+      "type": "protein",
+      "davis_id": 404
+    },
+    "417": {
+      "type": "protein",
+      "davis_id": 405
+    },
+    "418": {
+      "type": "protein",
+      "davis_id": 406
+    },
+    "419": {
+      "type": "protein",
+      "davis_id": 407
+    },
+    "420": {
+      "type": "protein",
+      "davis_id": 408
+    },
+    "421": {
+      "type": "protein",
+      "davis_id": 409
+    },
+    "422": {
+      "type": "protein",
+      "davis_id": 41
+    },
+    "423": {
+      "type": "protein",
+      "davis_id": 410
+    },
+    "424": {
+      "type": "protein",
+      "davis_id": 411
+    },
+    "425": {
+      "type": "protein",
+      "davis_id": 412
+    },
+    "426": {
+      "type": "protein",
+      "davis_id": 413
+    },
+    "427": {
+      "type": "protein",
+      "davis_id": 414
+    },
+    "428": {
+      "type": "protein",
+      "davis_id": 415
+    },
+    "429": {
+      "type": "protein",
+      "davis_id": 416
+    },
+    "430": {
+      "type": "protein",
+      "davis_id": 417
+    },
+    "431": {
+      "type": "protein",
+      "davis_id": 418
+    },
+    "432": {
+      "type": "protein",
+      "davis_id": 419
+    },
+    "433": {
+      "type": "protein",
+      "davis_id": 42
+    },
+    "434": {
+      "type": "protein",
+      "davis_id": 420
+    },
+    "435": {
+      "type": "protein",
+      "davis_id": 421
+    },
+    "436": {
+      "type": "protein",
+      "davis_id": 422
+    },
+    "437": {
+      "type": "protein",
+      "davis_id": 423
+    },
+    "438": {
+      "type": "protein",
+      "davis_id": 424
+    },
+    "439": {
+      "type": "protein",
+      "davis_id": 425
+    },
+    "440": {
+      "type": "protein",
+      "davis_id": 426
+    },
+    "441": {
+      "type": "protein",
+      "davis_id": 427
+    },
+    "442": {
+      "type": "protein",
+      "davis_id": 428
+    },
+    "443": {
+      "type": "protein",
+      "davis_id": 429
+    },
+    "444": {
+      "type": "protein",
+      "davis_id": 43
+    },
+    "445": {
+      "type": "protein",
+      "davis_id": 430
+    },
+    "446": {
+      "type": "protein",
+      "davis_id": 431
+    },
+    "447": {
+      "type": "protein",
+      "davis_id": 432
+    },
+    "448": {
+      "type": "protein",
+      "davis_id": 433
+    },
+    "449": {
+      "type": "protein",
+      "davis_id": 434
+    },
+    "450": {
+      "type": "protein",
+      "davis_id": 435
+    },
+    "451": {
+      "type": "protein",
+      "davis_id": 436
+    },
+    "452": {
+      "type": "protein",
+      "davis_id": 437
+    },
+    "453": {
+      "type": "protein",
+      "davis_id": 438
+    },
+    "454": {
+      "type": "protein",
+      "davis_id": 439
+    },
+    "455": {
+      "type": "protein",
+      "davis_id": 44
+    },
+    "456": {
+      "type": "protein",
+      "davis_id": 440
+    },
+    "457": {
+      "type": "protein",
+      "davis_id": 441
+    },
+    "458": {
+      "type": "protein",
+      "davis_id": 45
+    },
+    "459": {
+      "type": "protein",
+      "davis_id": 46
+    },
+    "460": {
+      "type": "protein",
+      "davis_id": 47
+    },
+    "461": {
+      "type": "protein",
+      "davis_id": 48
+    },
+    "462": {
+      "type": "protein",
+      "davis_id": 49
+    },
+    "463": {
+      "type": "protein",
+      "davis_id": 5
+    },
+    "464": {
+      "type": "protein",
+      "davis_id": 50
+    },
+    "465": {
+      "type": "protein",
+      "davis_id": 51
+    },
+    "466": {
+      "type": "protein",
+      "davis_id": 52
+    },
+    "467": {
+      "type": "protein",
+      "davis_id": 53
+    },
+    "468": {
+      "type": "protein",
+      "davis_id": 54
+    },
+    "469": {
+      "type": "protein",
+      "davis_id": 55
+    },
+    "470": {
+      "type": "protein",
+      "davis_id": 56
+    },
+    "471": {
+      "type": "protein",
+      "davis_id": 57
+    },
+    "472": {
+      "type": "protein",
+      "davis_id": 58
+    },
+    "473": {
+      "type": "protein",
+      "davis_id": 59
+    },
+    "474": {
+      "type": "protein",
+      "davis_id": 6
+    },
+    "475": {
+      "type": "protein",
+      "davis_id": 60
+    },
+    "476": {
+      "type": "protein",
+      "davis_id": 61
+    },
+    "477": {
+      "type": "protein",
+      "davis_id": 62
+    },
+    "478": {
+      "type": "protein",
+      "davis_id": 63
+    },
+    "479": {
+      "type": "protein",
+      "davis_id": 64
+    },
+    "480": {
+      "type": "protein",
+      "davis_id": 65
+    },
+    "481": {
+      "type": "protein",
+      "davis_id": 66
+    },
+    "482": {
+      "type": "protein",
+      "davis_id": 67
+    },
+    "483": {
+      "type": "protein",
+      "davis_id": 68
+    },
+    "484": {
+      "type": "protein",
+      "davis_id": 69
+    },
+    "485": {
+      "type": "protein",
+      "davis_id": 7
+    },
+    "486": {
+      "type": "protein",
+      "davis_id": 70
+    },
+    "487": {
+      "type": "protein",
+      "davis_id": 71
+    },
+    "488": {
+      "type": "protein",
+      "davis_id": 72
+    },
+    "489": {
+      "type": "protein",
+      "davis_id": 73
+    },
+    "490": {
+      "type": "protein",
+      "davis_id": 74
+    },
+    "491": {
+      "type": "protein",
+      "davis_id": 75
+    },
+    "492": {
+      "type": "protein",
+      "davis_id": 76
+    },
+    "493": {
+      "type": "protein",
+      "davis_id": 77
+    },
+    "494": {
+      "type": "protein",
+      "davis_id": 78
+    },
+    "495": {
+      "type": "protein",
+      "davis_id": 79
+    },
+    "496": {
+      "type": "protein",
+      "davis_id": 8
+    },
+    "497": {
+      "type": "protein",
+      "davis_id": 80
+    },
+    "498": {
+      "type": "protein",
+      "davis_id": 81
+    },
+    "499": {
+      "type": "protein",
+      "davis_id": 82
+    },
+    "500": {
+      "type": "protein",
+      "davis_id": 83
+    },
+    "501": {
+      "type": "protein",
+      "davis_id": 84
+    },
+    "502": {
+      "type": "protein",
+      "davis_id": 85
+    },
+    "503": {
+      "type": "protein",
+      "davis_id": 86
+    },
+    "504": {
+      "type": "protein",
+      "davis_id": 87
+    },
+    "505": {
+      "type": "protein",
+      "davis_id": 88
+    },
+    "506": {
+      "type": "protein",
+      "davis_id": 89
+    },
+    "507": {
+      "type": "protein",
+      "davis_id": 9
+    },
+    "508": {
+      "type": "protein",
+      "davis_id": 90
+    },
+    "509": {
+      "type": "protein",
+      "davis_id": 91
+    },
+    "510": {
+      "type": "protein",
+      "davis_id": 92
+    },
+    "511": {
+      "type": "protein",
+      "davis_id": 93
+    },
+    "512": {
+      "type": "protein",
+      "davis_id": 94
+    },
+    "513": {
+      "type": "protein",
+      "davis_id": 95
+    },
+    "514": {
+      "type": "protein",
+      "davis_id": 96
+    },
+    "515": {
+      "type": "protein",
+      "davis_id": 97
+    },
+    "516": {
+      "type": "protein",
+      "davis_id": 98
+    },
+    "517": {
+      "type": "protein",
+      "davis_id": 99
+    }
+  },
+  "num_entities": 518,
+  "num_relations": 4
+}

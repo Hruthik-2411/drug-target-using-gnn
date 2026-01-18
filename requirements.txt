@@ -1,0 +1,13 @@
+torch
+torchvision
+torchtext
+torchmetrics
+torch-geometric
+rdkit-pypi
+numpy
+pandas
+scikit-learn
+tqdm
+pyyaml
+transformers
+biopython

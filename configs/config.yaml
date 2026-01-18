@@ -1,0 +1,22 @@
+data:
+  davis_dir: data/davis/
+  output_dir: data/processed/
+  smiles_file: data/davis/drugs.txt
+  protein_file: data/davis/targets.txt
+  affinity_file: data/davis/a.txt
+  kg_dir: data/processed/kg_triples.csv  
+
+model:
+  gnn_hidden_dim: 128
+  gnn_layers: 3
+  kg_embedding_dim: 100
+  dropout: 0.3
+
+training:
+  batch_size: 64
+  lr: 0.001
+  epochs: 50
+  device: cpu
+
+preprocessing:
+  protbert_model_name: Rostlab/prot_bert
